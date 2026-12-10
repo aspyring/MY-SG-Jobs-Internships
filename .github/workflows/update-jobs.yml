@@ -20,11 +20,13 @@ jobs:
         with:
           python-version: "3.x"
 
-      - name: Fetch the original Markdown
+      - name: Fetch source Markdown files
         run: |
           git remote add upstream https://github.com/speedyapply/2027-SWE-College-Jobs.git
           git fetch upstream main
-          git show upstream/main:NEW_GRAD_INTL.md > NEW_GRAD_INTL.md
+          while IFS= read -r file; do
+            git show "upstream/main:$file" > "$file"
+          done < <(git ls-tree -r --name-only upstream/main | grep -Ei '^[^/]*(intl|intern)[^/]*\.md$' || true)
 
       - name: Run the location filter
         run: python my.py
