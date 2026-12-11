@@ -56,10 +56,7 @@ def main() -> None:
                 cells = split_cells(line)
                 if cells and all(not cell.strip("-: ") for cell in cells):
                     section["separator"] = line
-                elif cells and any(
-                    word in cells[0].casefold()
-                    for word in ("company", "employer")
-                ):
+                elif cells and cells[0].casefold() in ("company", "employer"):
                     section["header"] = line
                     headers = [cell.casefold() for cell in cells]
                     section["location_index"] = next(

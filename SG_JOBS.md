@@ -12,7 +12,7 @@
 | <a href="https://www.tiktok.com"><strong>TikTok</strong></a> | Software Engineer Graduate - Global Advertising Data Platform - 2027 Start | Singapore | <a href="https://lifeattiktok.com/search/7675576164169091381"><img src="https://i.imgur.com/JpkfjIq.png" alt="Apply" width="70"/></a> | 114d |
 
 ### Other
-| <a href="http://www.netcompany.com"><strong>Netcompany</strong></a> | Java Developer - f/m | Warsaw, Poland | <a href="https://jobs.smartrecruiters.com/Netcompany1/744000153691549-java-developer-f-m-?oga=true"><img src="https://i.imgur.com/JpkfjIq.png" alt="Apply" width="70"/></a> | 65d |
+| Company | Position | Location | Posting | Age |
 |---|---|---|---|---|
 | <a href="https://www.westerndigital.com"><strong>Western Digital</strong></a> | Application Developer 2 - Automation | Singapore, Singapore | <a href="https://jobs.smartrecruiters.com/WesternDigital/744000166125519-application-developer-2-automation?oga=true"><img src="https://i.imgur.com/JpkfjIq.png" alt="Apply" width="70"/></a> | 2d |
 | <a href="https://dxc.com"><strong>DXC Technology</strong></a> | Junior ServiceNow Developer | Singapore | <a href="https://dxctechnology.wd1.myworkdayjobs.com/en-US/dxcjobs/job/SGP---SINGAPORE/Junior-ServiceNow-Developer_51592058-1"><img src="https://i.imgur.com/JpkfjIq.png" alt="Apply" width="70"/></a> | 21d |

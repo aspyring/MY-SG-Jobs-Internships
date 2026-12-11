@@ -4,7 +4,7 @@
 
 
 ### Other
-| <a href="http://www.netcompany.com"><strong>Netcompany</strong></a> | Java Developer - f/m | Warsaw, Poland | <a href="https://jobs.smartrecruiters.com/Netcompany1/744000153691549-java-developer-f-m-?oga=true"><img src="https://i.imgur.com/JpkfjIq.png" alt="Apply" width="70"/></a> | 65d |
+| Company | Position | Location | Posting | Age |
 |---|---|---|---|---|
 | <a href="https://www.jabil.com"><strong>Jabil</strong></a> | Software Engineer I | Penang, Malaysia | <a href="https://jabil.wd5.myworkdayjobs.com/en-US/jabil_careers/job/MYS---Penang---EMS---Plant-1/Software-Engineer-I_J2474892-1"><img src="https://i.imgur.com/JpkfjIq.png" alt="Apply" width="70"/></a> | 0d |
 | <a href="https://www.motorolasolutions.com"><strong>Motorola Solutions</strong></a> | Software Engineer - Fresh Graduate | Penang, Malaysia | <a href="https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Penang-Malaysia/Software-Engineer--Fresh-Graduate-_R71410"><img src="https://i.imgur.com/JpkfjIq.png" alt="Apply" width="70"/></a> | 2d |
