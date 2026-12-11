@@ -18,14 +18,19 @@ def location_matches(location: str, code: str, country: str) -> bool:
     )
 
 def main() -> None:
+    generated_files = {
+        f"{code}_{kind}.md".casefold()
+        for code in LOCATIONS
+        for kind in ("JOBS", "INTERNSHIPS")
+    }
     sources = [
         path for path in ROOT.glob("*.md")
-        if ("intl" in path.stem.casefold() or "intern" in path.stem.casefold())
+        if path.name.casefold() not in generated_files
+        and ("intl" in path.stem.casefold() or "intern" in path.stem.casefold())
     ]
     if not sources:
         raise FileNotFoundError("No INTL or internship Markdown source files found.")
 
-    # Collect output sections by location and type.
     results = {
         (code, kind): []
         for code in LOCATIONS
